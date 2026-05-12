@@ -1,0 +1,200 @@
+<mxfile host="65bd71144e">
+    <diagram id="ct-customer-information-inbound" name="Commercetools Customer Information Inbound">
+        <mxGraphModel dx="1456" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1500" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="azure-label" value="Azure" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="160" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="web-label" value="Web" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="1680" y="160" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="divider" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="1570" y="1020" as="sourcePoint"/>
+                        <mxPoint x="1570" y="200" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <object placeholders="1" c4Name="rg-zm-esb-commercetools-{env}" c4Type="ContainerScopeBoundary" c4Application="Resourcegroup" label="&lt;font&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="rg-commercetools">
+                    <mxCell style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" parent="1" vertex="1">
+                        <mxGeometry x="60" y="270" width="850" height="670" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object placeholders="1" c4Name="rg-zm-esb-common-{env}" c4Type="ContainerScopeBoundary" c4Application="Resourcegroup" label="&lt;font&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="rg-common">
+                    <mxCell style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" parent="1" vertex="1">
+                        <mxGeometry x="930" y="270" width="600" height="670" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object placeholders="1" c4Name="vnet-zm-esb-{env} / snet-zm-esb-commercetools-{env}" c4Type="ContainerScopeBoundary" c4Application="VNet/Subnet" label="&lt;font&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="vnet-commercetools">
+                    <mxCell style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" parent="1" vertex="1">
+                        <mxGeometry x="80" y="421" width="820" height="459" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object placeholders="1" c4Name="vnet-zm-esb-{env} / snet-zm-esb-common-{env}" c4Type="ContainerScopeBoundary" c4Application="VNet / Subnet" label="&lt;font&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="vnet-common">
+                    <mxCell style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" parent="1" vertex="1">
+                        <mxGeometry x="940" y="660" width="370" height="210" as="geometry"/>
+                    </mxCell>
+                </object>
+                <mxCell id="la-group" value="" style="group" parent="1" connectable="0" vertex="1">
+                    <mxGeometry x="110" y="460" width="750" height="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="la-box" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=32;absoluteArcSize=1;strokeWidth=1.5;container=0;" parent="la-group" vertex="1">
+                    <mxGeometry y="11" width="750" height="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="la-icon" value="" style="image;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/internet_of_things/Logic_Apps.svg;spacingLeft=30;spacingBottom=30;resizable=0;" parent="la-group" vertex="1">
+                    <mxGeometry x="14" y="23" width="41" height="29" as="geometry"/>
+                </mxCell>
+                <mxCell id="la-name" value="logic-zm-esb-commercetools-{env}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=15;fontColor=#333333;fontStyle=1;resizable=0;" parent="la-group" vertex="1">
+                    <mxGeometry x="75" y="13" width="310" height="33" as="geometry"/>
+                </mxCell>
+                <mxCell id="la-type" value="Logic App" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=#333333;resizable=0;" parent="la-group" vertex="1">
+                    <mxGeometry x="75" y="34" width="58" height="33" as="geometry"/>
+                </mxCell>
+                <mxCell id="st-commercetools" value="stzmesbcommercetools{env}" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/storage/Storage_Accounts.svg;" parent="la-group" vertex="1">
+                    <mxGeometry x="80" y="230" width="26" height="21" as="geometry"/>
+                </mxCell>
+                <mxCell id="asp-commercetools" value="asp-zm-esb-commercetools-{env}" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/app_services/App_Service_Plans.svg;rounded=1;strokeColor=#666666;strokeWidth=1.5;verticalAlign=middle;arcSize=32;absoluteArcSize=1;fontFamily=Helvetica;fontColor=#333333;fillColor=#f5f5f5;" parent="la-group" vertex="1">
+                    <mxGeometry x="360" y="229" width="24" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="wf1" value="&amp;nbsp;wf-in-customerinformation-commercetools-001" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/integration/Logic_Apps.svg;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="550" width="67" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="sb-topic" value="sb-zm-esb-common-{env}&#xa;&#xa;&lt;b&gt;Topic&lt;/b&gt;&#xa;sbt-customerinformation" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/integration/Service_Bus.svg;" parent="1" vertex="1">
+                    <mxGeometry x="1130" y="300" width="56.67" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="sb-sub" value="sb-zm-esb-common-{env}&#xa;&#xa;&lt;b&gt;Subscription&lt;/b&gt;&#xa;sbts-commercetools-customerinformation" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/Service_Bus.svg;" parent="1" vertex="1">
+                    <mxGeometry x="1000" y="370" width="50" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="sb-queue" value="sb-zm-esb-common-{env}&#xa;&#xa;&lt;b&gt;Queue&lt;/b&gt;&#xa;sbq-logmessages" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/integration/Service_Bus.svg;" parent="1" vertex="1">
+                    <mxGeometry x="1310" y="300" width="56.67" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="st-common" value="stzmesbcommon{env}&#xa;&#xa;&lt;b&gt;Containers&lt;/b&gt;&#xa;customerinformation&#xa;log" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/storage/Storage_Accounts.svg;" parent="1" vertex="1">
+                    <mxGeometry x="1120" y="690" width="52.5" height="42" as="geometry"/>
+                </mxCell>
+                <mxCell id="commercetools-ext" value="Commercetools&#xa;(REST API)" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1660" y="560" width="130" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="pe-group" value="" style="group" parent="1" connectable="0" vertex="1">
+                    <mxGeometry x="550" y="690" width="166" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="pe-nic-icon" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/networking/Network_Interfaces.svg;" parent="pe-group" vertex="1">
+                    <mxGeometry x="3" y="5" width="22.67" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="pe-nic-label" value="network interfaces" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="pe-group" vertex="1">
+                    <mxGeometry x="16" width="140" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="pe-icon" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Private_Endpoints.svg;" parent="pe-group" vertex="1">
+                    <mxGeometry x="2" y="28" width="25.95" height="24.68" as="geometry"/>
+                </mxCell>
+                <mxCell id="pe-label" value="private endpoints" style="text;whiteSpace=wrap;html=1;" parent="pe-group" vertex="1">
+                    <mxGeometry x="36" y="27" width="130" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="pe-divider" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="110" y="680" as="sourcePoint"/>
+                        <mxPoint x="860" y="680" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-1" value="&lt;b&gt;1.&lt;/b&gt; Peek-lock trigger on subscription" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="sb-sub" target="wf1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1025" y="450"/>
+                            <mxPoint x="433" y="450"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-2" value="&lt;b&gt;2.&lt;/b&gt; Read blob payload" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="wf1" target="st-common" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="433" y="650"/>
+                            <mxPoint x="1146" y="650"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-3" value="&lt;b&gt;3.&lt;/b&gt; GET /customers?where=email" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="wf1" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="700" y="576"/>
+                            <mxPoint x="700" y="560"/>
+                        </Array>
+                        <mxPoint x="1000" y="560" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-4" value="&lt;b&gt;4.&lt;/b&gt; Forward to CT API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="2" target="commercetools-ext" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1400" y="560"/>
+                            <mxPoint x="1400" y="580"/>
+                        </Array>
+                        <mxPoint x="1120" y="560" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-5" value="&lt;b&gt;5.&lt;/b&gt; POST /customers/{id} (setCustomField voyadoContactID)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="wf1" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="434" y="610"/>
+                            <mxPoint x="700" y="610"/>
+                            <mxPoint x="700" y="630"/>
+                            <mxPoint x="1060" y="630"/>
+                        </Array>
+                        <mxPoint x="1000" y="630" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-6" value="&lt;b&gt;6.&lt;/b&gt; Forward POST to CT API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="2" target="commercetools-ext" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1063" y="630"/>
+                            <mxPoint x="1400" y="630"/>
+                            <mxPoint x="1400" y="620"/>
+                        </Array>
+                        <mxPoint x="1120" y="630" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-7" value="&lt;b&gt;7.&lt;/b&gt; Complete msg (success) / DLQ (failure)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="wf1" target="sb-sub" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="433" y="480"/>
+                            <mxPoint x="1025" y="480"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-8" value="&lt;b&gt;8.&lt;/b&gt; Upload log blob" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="wf1" target="st-common" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="380" y="670"/>
+                            <mxPoint x="1146" y="670"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-9" value="&lt;b&gt;9.&lt;/b&gt; Send log message to queue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;labelBackgroundColor=light-dark(#f7cfcf, #ededed);" parent="1" source="wf1" target="sb-queue" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="350" y="520"/>
+                            <mxPoint x="350" y="325"/>
+                            <mxPoint x="1310" y="325"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rg-icon-ct" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/general/Resource_Groups.svg;" parent="1" vertex="1">
+                    <mxGeometry x="870" y="900" width="30" height="31.88" as="geometry"/>
+                </mxCell>
+                <mxCell id="rg-icon-common" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/general/Resource_Groups.svg;" parent="1" vertex="1">
+                    <mxGeometry x="1490" y="900" width="30" height="31.88" as="geometry"/>
+                </mxCell>
+                <mxCell id="snet-icon-ct" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;" parent="1" vertex="1">
+                    <mxGeometry x="870" y="845" width="20" height="33.4" as="geometry"/>
+                </mxCell>
+                <mxCell id="snet-icon-common" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;" parent="1" vertex="1">
+                    <mxGeometry x="1280" y="835" width="20" height="33.4" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/integration/API_Management_Services.svg;" vertex="1" parent="1">
+                    <mxGeometry x="1030" y="546" width="65" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="&lt;b style=&quot;forced-color-adjust: none; color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;apim-zm-esb-common-{env}&lt;/b&gt;&lt;br style=&quot;forced-color-adjust: none; color: rgb(63, 63, 63); scrollbar-color: rgb(226, 226, 226) rgb(251, 251, 251); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="1000" y="525" width="170" height="25" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
